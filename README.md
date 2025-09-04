@@ -1,9 +1,9 @@
-í²³ Bank Account Management System (Streamlit + MySQL)
+ï¿½ï¿½ï¿½ Bank Account Management System (Streamlit + MySQL)
 
 A simple banking demo built with Streamlit (UI) and MySQL (database).
 Users can register, login, deposit/withdraw money, and view transaction history.
 
-í·© Features
+ï¿½ï¿½ï¿½ Features
 
 Register & Login
 
@@ -13,7 +13,7 @@ Passbook (transaction history)
 
 Auto-refresh after each transaction
 
-í» ï¸ Tech Stack
+ï¿½ï¿½ï¿½ï¸ Tech Stack
 
 Frontend: Streamlit
 
@@ -21,7 +21,7 @@ Backend: MySQL
 
 Language/Libraries: Python, Pandas, mysql-connector-python
 
-íº€ Setup & Run
+ï¿½ï¿½ï¿½ Setup & Run
 1) Clone the repository
 git clone https://github.com/Payal300604/BankApp-Streamlit.git
 cd BankApp-Streamlit/Stream_lit
@@ -40,8 +40,8 @@ streamlit run bank_app.py
 
 Then open: http://localhost:8501
 
-í³¸ Screenshots
-## í¶¼ï¸ Demo
+ï¿½ï¿½ï¿½ Screenshots
+## ï¿½ï¿½ï¿½ï¸ Demo
 
 ### Home Page
 ![Home Page](images/Home_page.png)
@@ -58,7 +58,7 @@ Then open: http://localhost:8501
 ![Check_Balance](images/Check_Balance.png)
 
 ### Passbook
-![Passbook](images/passbook.png)
+![Passbook](images/Passbook.png)
 
 ### Feedback
 ![Feedback](images/Feedback.png)
